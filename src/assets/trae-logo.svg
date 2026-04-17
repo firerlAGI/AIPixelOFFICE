@@ -1,0 +1,13 @@
+<svg width="100" height="100" viewBox="0 0 400 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Shape (L-bracket) -->
+  <path d="M40 60 H340 V280 H80 V240 H40 V60 Z" fill="#76E49E" />
+  
+  <!-- Inner Cutout / Face screen -->
+  <path d="M80 100 H300 V240 H80 V100 Z" fill="#000000" />
+  
+  <!-- Left Eye (Diamond) -->
+  <path d="M125 170 L155 140 L185 170 L155 200 Z" fill="#76E49E" />
+  
+  <!-- Right Eye (Diamond) -->
+  <path d="M215 170 L245 140 L275 170 L245 200 Z" fill="#76E49E" />
+</svg>
